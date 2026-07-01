@@ -1,0 +1,3 @@
+e:\Project-I\Blink\build\core\ColorFormat.c.o: \
+ C:\Users\Manibharathy\AppData\Local\Arduino15\packages\esp32\hardware\esp32\3.3.10\cores\esp32\ColorFormat.c \
+ C:\Users\Manibharathy\AppData\Local\Arduino15\packages\esp32\hardware\esp32\3.3.10\cores\esp32\ColorFormat.h

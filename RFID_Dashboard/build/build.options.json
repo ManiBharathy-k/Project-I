@@ -1,0 +1,9 @@
+{
+  "additionalFiles": "..\\..",
+  "compiler.optimization_flags": "-Os",
+  "customBuildProperties": "",
+  "fqbn": "esp32:esp32:esp32",
+  "hardwareFolders": "C:\\Users\\Manibharathy\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\2.0.17,C:\\Users\\Manibharathy\\AppData\\Local\\Arduino15\\packages\\esp32\\hardware\\esp32\\2.0.17",
+  "otherLibrariesFolders": "C:\\Users\\Manibharathy\\Documents\\Arduino\\libraries",
+  "sketchLocation": "E:\\Project-I\\RFID_Dashboard"
+}
